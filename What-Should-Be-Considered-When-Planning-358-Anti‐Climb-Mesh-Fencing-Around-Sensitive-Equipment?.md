@@ -1,6 +1,6 @@
 # What Should Be Considered When Planning 358 Anti-Climb Mesh Fencing Around Sensitive Equipment?
 
-Sensitive equipment at commercial, industrial and government facilities often requires protection from unauthorised access, accidental damage and operational interference. Electrical installations, communication systems, control panels and specialist machinery may each have different access and maintenance requirements. Planning [**[358 anti-climb mesh fencing](https://pandcfencing.com.au/products/358-anti-climb-mesh-fencing/)**](https://pandcfencing.com.au/products/358-anti-climb-mesh-fencing/) around these assets involves assessing security risks, equipment layouts, surveillance coverage and the practical needs of authorised personnel.
+Sensitive equipment at commercial, industrial and government facilities often requires protection from unauthorised access, accidental damage and operational interference. Electrical installations, communication systems, control panels and specialist machinery may each have different access and maintenance requirements. Planning [358 anti-climb mesh fencing](https://pandcfencing.com.au/products/358-anti-climb-mesh-fencing/) around these assets involves assessing security risks, equipment layouts, surveillance coverage and the practical needs of authorised personnel.
 
 ## 1. Identify Equipment Requiring Restricted Access
 
@@ -30,7 +30,7 @@ The complete installation needs to function as a consistent boundary rather than
 
 Authorised employees, contractors and specialist technicians may need controlled access to protected equipment. Gate locations should therefore be based on actual maintenance and operational requirements.
 
-A compatible [**[358 mesh gate](https://pandcfencing.com.au/358-mesh-gate-access-control/)**](https://pandcfencing.com.au/358-mesh-gate-access-control/) can help maintain consistency with the surrounding fence while providing a designated entrance. Gate width, opening direction, locking hardware and access-control arrangements should be selected according to the intended use.
+A compatible [358 mesh gate](https://pandcfencing.com.au/358-mesh-gate-access-control/)can help maintain consistency with the surrounding fence while providing a designated entrance. Gate width, opening direction, locking hardware and access-control arrangements should be selected according to the intended use.
 
 Where vehicles or equipment need to enter the restricted area, sufficient clearance and manoeuvring space should also be allowed.
 
